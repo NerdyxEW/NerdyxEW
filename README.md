@@ -8,7 +8,7 @@ I go to **The Collegiate School** (Upper School, **RVA**), class of **2027**.
 
 ---
 
-## Tech I use
+## Primary coding languages I use
 
 <p align="left">
   <img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
